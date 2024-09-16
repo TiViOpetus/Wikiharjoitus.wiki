@@ -40,4 +40,4 @@ Slash | Kauttaviiva | `/`-merkki
 Back slash | Kenoviiva | `\`-merkki
 
 ### Harjoitus1
-Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä taulukko, johon tulee 3 saraketta: Nimi suomeksi, Nimi englanniksi ja Symboli ja näppäinkomento. Näppäinkomennot koodina (harmaalla pohjalla).
+Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä taulukko, johon tulee 3 saraketta: Nimi suomeksi, Nimi englanniksi ja Symboli sekä näppäinkomento. Näppäinkomennot koodina (harmaalla pohjalla).
