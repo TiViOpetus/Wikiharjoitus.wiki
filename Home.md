@@ -46,5 +46,5 @@ Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä tauluk
 |---|---|---|
 (Kaari)sulku | (Arch) bracket | `( )` `VAIHTO` + `8` ja `VAIHTO` + `9`
 Hakasulku | Square bracket | `[ ]` `ALT GR` + `8` ja `ALT GR` + `9`
-Aaltosulku | Curly bracket | `{ }  `ALT GR` + `7` ja `ALT GR` + `0`
+Aaltosulku | Curly bracket | `{ }`  `ALT GR` + `7` ja `ALT GR` + `0`
 Kulmasulku | Angle bracket | `< >` `<` ja `SHIFT` + `<`
