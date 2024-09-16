@@ -48,3 +48,5 @@ Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä tauluk
 Hakasulku | Square bracket | `[ ]` `ALT GR` + `8` ja `ALT GR` + `9`
 Aaltosulku | Curly bracket | `{ }`  `ALT GR` + `7` ja `ALT GR` + `0`
 Kulmasulku | Angle bracket | `< >` `<` ja `SHIFT` + `<`
+
+> :warning: Githubin markdown ei tue ylä ja alaindeksejä normaalilla tavalla, vaan joudumme käyttämään **html**-tageja niiden tekemiseen. 
