@@ -41,3 +41,10 @@ Back slash | Kenoviiva | `\`-merkki
 
 ### Harjoitus1
 Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä taulukko, johon tulee 3 saraketta: Nimi suomeksi, Nimi englanniksi ja Symboli sekä näppäinkomento. Näppäinkomennot koodina (harmaalla pohjalla).
+
+| Suomi | Englanti | Symboli ja näppäinkomennot |
+|---|---|---|
+(Kaari)sulku | (Arch) bracket | `( )` `VAIHTO` + `8` ja `VAIHTO` + `9`
+Hakasulku | Square bracket | `[ ]` `ALT GR` + `8` ja `ALT GR` + `9`
+Aaltosulku | Curly bracket | `{ }  `ALT GR` + `7` ja `ALT GR` + `0`
+Kulmasulku | Angle bracket | `< >` `<` ja `SHIFT` + `<`
