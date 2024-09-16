@@ -50,3 +50,8 @@ Aaltosulku | Curly bracket | `{ }`  `ALT GR` + `7` ja `ALT GR` + `0`
 Kulmasulku | Angle bracket | `< >` `<` ja `SHIFT` + `<`
 
 > :warning: Githubin markdown ei tue ylä ja alaindeksejä normaalilla tavalla, vaan joudumme käyttämään **html**-tageja niiden tekemiseen. 
+
+## Ala- ja yläindeksit
+Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `<sup> indeksi </sup>`avulla. Alaindeksi (subscritp) taas tehdään `<sub> indeksi </sub> merkinnällä.
+
+Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>O
